@@ -1,0 +1,96 @@
+#hero{
+ width: 100vw; 
+   height: 583.5px;
+   background-color: #0f172a;
+   overflow: hidden;
+   min-height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+#hero p{
+    font-size: 1.3rem;
+}
+
+
+
+#games{
+    background-color: #1e293b;
+}
+
+
+
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+    justify-content: center;
+}
+
+
+
+
+.card{
+   width: 35%;
+margin-top: 50px;
+transition: all 0.5s ;
+}
+
+.card:hover{
+    transform: scale(1.05)
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    overflow-x: hidden;
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:768px){
+    .cards{
+        margin-left: 10px;
+    }
+}
